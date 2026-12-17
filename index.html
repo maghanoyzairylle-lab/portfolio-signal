@@ -3,44 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zairylle Maghanoy | Developer Portfolio</title>
+<title>Zairylle Mark D. Maghanoy | Developer Portfolio</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:white;color:#1f2937;font:16px/1.58 system-ui,sans-serif}
+body{margin:0;background:#fcfbf7;color:#292824;font:16px/1.58 system-ui,sans-serif}
 main,header div{width:min(92%,1090px);margin:auto}
-header{background:#f6f8fa;border-bottom:1px solid #d5dce4}
+header{background:#f4f2ec;border-bottom:1px solid #dcd9d1}
 header div,dl div,.links,nav{display:flex;gap:16px;align-items:center}
 header div{padding:16px 0;font-size:14px;gap:10px}
-header b{font:700 19px monospace;color:#075eb9}
+header b{font:700 19px monospace;color:#292824}
 main{display:grid;grid-template-columns:255px minmax(0,1fr);gap:44px;padding:36px 0 72px}
-a{color:#075eb9;text-decoration:none;text-underline-offset:4px}
+a{color:#292824;text-decoration:none;text-underline-offset:4px}
 a:hover{text-decoration:underline}
-:focus-visible{outline:3px solid #075eb9;outline-offset:2px}
-.avatar{display:grid;place-items:center;width:164px;aspect-ratio:1;border-radius:50%;background:#e8f2ff;color:#154f93;border:1px solid #b9d5f5;font-size:58px;font-weight:700;letter-spacing:-.07em}
+:focus-visible{outline:3px solid #292824;outline-offset:2px}
+.avatar{display:grid;place-items:center;width:164px;aspect-ratio:1;border-radius:50%;background:#f4f2ec;color:#292824;border:1px solid #dcd9d1;font-size:58px;font-weight:700;letter-spacing:-.07em}
 h1,h2,h3,p,dl,dd,ul{margin:0}
 h1{font-size:25px;letter-spacing:-.04em;line-height:1.2;margin:20px 0 3px}
 aside p{margin-top:14px}
-small,dd,.place,td{color:#536172;font-size:14px}
+small,dd,.place,td{color:#5c5952;font-size:14px}
 .links{margin:16px 0 22px;font-weight:600;font-size:15px}
-aside section{border-top:1px solid #d5dce4;padding:18px 0;font-size:14px}
+aside section{border-top:1px solid #dcd9d1;padding:18px 0;font-size:14px}
 aside h2{font-size:16px;margin-bottom:6px}
 ul{padding-left:19px}li+li{margin-top:7px}
-nav{gap:4px;border-bottom:1px solid #d5dce4;flex-wrap:wrap}
-nav a{color:#354052;padding:10px 12px;border-bottom:3px solid transparent;font-size:15px}
-nav a:hover{background:#f6f8fa;text-decoration:none}
-nav a[aria-current]{font-weight:600;border-color:#126bc9;color:#152232}
-article section{margin-top:20px;border:1px solid #d5dce4;border-radius:10px;padding:22px 26px;scroll-margin-top:16px}
+nav{gap:4px;border-bottom:1px solid #dcd9d1;flex-wrap:wrap}
+nav a{color:#292824;padding:10px 12px;border-bottom:3px solid transparent;font-size:15px}
+nav a:hover{background:#f4f2ec;text-decoration:none}
+nav a[aria-current]{font-weight:600;border-color:#292824;color:#292824}
+article section{margin-top:20px;border:1px solid #dcd9d1;border-radius:10px;padding:22px 26px;scroll-margin-top:16px}
 h2{font-size:20px;letter-spacing:-.025em;margin-bottom:13px}
 h3{font-size:16px}
 p+p{margin-top:10px}
-.job+.job,dl div+div{border-top:1px solid #e2e7ed;margin-top:15px;padding-top:15px}
+.job+.job,dl div+div{border-top:1px solid #dcd9d1;margin-top:15px;padding-top:15px}
 .job p{margin-top:5px;font-size:15px}
 table{width:100%;border-collapse:collapse;text-align:left}
-th{background:#f6f8fa;font-size:14px;font-weight:600;padding:10px 8px;border-block:1px solid #d5dce4}
+th{background:#f4f2ec;font-size:14px;font-weight:600;padding:10px 8px;border-block:1px solid #dcd9d1}
 th:last-child{text-align:right}
 td{text-align:center;padding:24px 0 6px}
 dl div{justify-content:space-between}
-.meta{font-size:15px;color:#42536a;margin-top:6px}
+.meta{font-size:15px;color:#5c5952;margin-top:6px}
 @media(max-width:870px){
 main{display:flex;flex-direction:column;gap:6px;padding-top:22px}
 aside{display:contents}.profile{order:-1}article{margin-bottom:20px}
@@ -50,15 +50,34 @@ nav{gap:0;justify-content:space-between}nav a{font-size:14px;padding:10px 3px}
 article section{padding:18px 15px}th{font-size:12px;padding:9px 3px}
 }
 @media(max-width:405px){nav a{width:50%;text-align:center}}
+header{position:sticky;top:0;z-index:2}
+header div{padding:0;min-height:62px;flex-wrap:wrap}
+nav{margin-left:auto;border:0;align-self:stretch}
+nav a{display:flex;align-items:center;padding:12px 10px}
+nav a:hover{background:#e9e6dd}
+.avatar{position:relative;overflow:hidden;width:200px}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.links a{text-decoration:underline}
+article section{background:#fffefa;scroll-margin-top:var(--offset,140px)}
+article section:first-child{margin-top:0}
+dl div{display:grid;grid-template-columns:32% 1fr;gap:14px}
+dt{font-weight:600;font-size:15px}
+@media(max-width:870px){
+header div{padding-top:9px;gap:4px 10px}
+nav{width:100%}nav a{padding:10px 2px}
+.avatar{width:75px}
+dl div{display:block}dd{margin-top:3px}
+}
+@media(max-width:405px){nav a{width:auto;font-size:12px;padding:7px 1px}nav{display:grid;grid-template-columns:repeat(3,1fr)}nav a{justify-content:center}}
 </style>
 </head>
 <body>
-<header><div><b aria-hidden="true">&lt;/&gt;</b> Developer portfolio</div></header>
+<header><div><b aria-hidden="true">&lt;/&gt;</b> <strong>Developer portfolio</strong><nav aria-label="Portfolio"><a href="#about">Overview</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a></nav></div></header>
 <main>
 <aside>
 <div class="profile">
-<div class="avatar" aria-hidden="true">ZM</div>
-<h1>Zairylle Maghanoy</h1>
+<div class="avatar" ><span aria-hidden="true">ZM</span><img alt="Zairylle Mark D. Maghanoy" src="data:image/jpeg;base64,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" onerror="this.hidden=true"></div>
+<h1>Zairylle Mark D. Maghanoy</h1>
 <small>@maghanoyzairylle-lab</small>
 <p>First-year BS Computer Science student</p>
 <p class="place">Cebu, Philippines</p>
@@ -68,7 +87,7 @@ article section{padding:18px 15px}th{font-size:12px;padding:9px 3px}
 <section><h2>Memberships</h2><ul><li>Google Developer Groups on Campus CIT-U</li><li>AWS Student Builder Group</li><li>Computer Students Society</li><li>Honor Society</li></ul></section>
 </aside>
 <article>
-<nav aria-label="Portfolio"><a href="#about">Overview</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a></nav>
+
 <section id="about"><h2>About me</h2>
 <p>I’m Zairylle, a computer science student interested in remote work in cloud infrastructure and defensive cybersecurity.</p>
 <p>I learn best by building something small, changing one thing, and testing it again. My favorite part is explaining why the result changed.</p></section>
@@ -85,9 +104,10 @@ article section{padding:18px 15px}th{font-size:12px;padding:9px 3px}
 <section id="skills">
 <h2>Skills</h2>
 <dl>
-<div><dt>C fundamentals</dt><dd>Coursework</dd></div>
-<div><dt>JavaScript / Node.js</dt><dd>Learning</dd></div>
-<div><dt>Git</dt><dd>Learning</dd></div>
+<div><dt>C</dt><dd>Conditionals, loops, and arrays in coursework</dd></div>
+<div><dt>JavaScript / Node.js</dt><dd>Frontend and backend contributions at SYNK</dd></div>
+<div><dt>Git</dt><dd>Team version control while refactoring code at SYNK</dd></div>
+<div><dt>Cloud security</dt><dd>Currently studying cloud infrastructure and defensive cybersecurity</dd></div>
 </dl>
 </section>
 <section id="certifications">
@@ -97,6 +117,10 @@ article section{padding:18px 15px}th{font-size:12px;padding:9px 3px}
 </article>
 </main>
 <script>
+const bar=document.querySelector('header');
+function offset(){document.documentElement.style.setProperty('--offset',bar.offsetHeight+16+'px')}
+offset();
+new ResizeObserver(offset).observe(bar);
 function highlight(hash){
  for(const link of document.querySelectorAll('nav a')){
  if(link.hash===(hash||'#about')) link.setAttribute('aria-current','location');
