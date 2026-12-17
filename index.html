@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zairylle Maghanoy | Developer Portfolio</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#faf5e8;color:#102f25;font:17px/1.6 Georgia,serif;border-top:7px solid #113d2d}
+.wrap{width:min(89%,1050px);margin:auto}
+header,nav,footer div,dl div,.folio{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+header{padding:20px 0;border-bottom:4px double #537161}
+nav{gap:clamp(16px,3vw,48px)}
+a{color:inherit;text-underline-offset:5px}
+nav a{text-decoration:none;padding:8px 0}
+a:hover{text-decoration:underline;text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #a27334;outline-offset:4px}
+header,footer,th,dd,.folio,.meta{font:500 15px/1.5 system-ui,sans-serif}
+.brand{font:italic 30px Georgia,serif;letter-spacing:-.12em;text-decoration:none;padding-right:6px}
+.folio,.meta{font-size:12px;font-weight:650;letter-spacing:.15em;text-transform:uppercase;color:#405d4d}
+.folio{margin-top:32px}
+h1,h2,h3{font-weight:400;margin:0;letter-spacing:-.045em;line-height:1.1}
+h1{text-align:center;font-size:min(10.4vw,122px);padding:34px 0 46px}
+em{color:#215239}
+section{border-top:1px solid #91a18c;display:grid;grid-template-columns:29% 1fr;padding:40px 0;scroll-margin-top:10px}
+h2{font-size:clamp(30px,3.25vw,40px)}
+h2:before{content:attr(data-n);display:block;font:italic 17px Georgia,serif;color:#546b56;letter-spacing:0;margin-bottom:8px}
+h3{font-size:clamp(25px,3vw,34px);max-width:25ch;line-height:1.2}
+p{margin:0;max-width:55ch}
+.intro{font-size:clamp(21px,2.1vw,27px);line-height:1.38;letter-spacing:-.02em}
+.intro+p{margin-top:18px;font:17px/1.65 system-ui,sans-serif;color:#324c40}
+table{width:100%;border-collapse:collapse;text-align:left;align-self:start}
+th{padding:4px 4px 13px 0;border-bottom:1px solid #91a18c;font-weight:600}
+th:last-child{text-align:right;padding-right:0}
+td{padding:24px 0 6px;color:#506553;font-style:italic}
+dl,dd{margin:0}
+dl div{padding:12px 0;border-bottom:1px solid #c3c9b6}
+dl div:first-child{padding-top:0}
+dl div:last-child{border:0;padding-bottom:0}
+dt{font-size:21px}
+dd{color:#385844}
+.meta{margin-top:16px;letter-spacing:.09em}
+footer{background:#113d2d;color:#faf5e8;padding:28px 0;margin-top:28px}
+@media(max-width:760px){
+header{flex-wrap:wrap;gap:6px}nav{order:3;width:100%;gap:6px;font-size:14px}
+.folio{font-size:10px;letter-spacing:.08em;margin-top:26px}
+h1{font-size:17vw;line-height:.98;padding:34px 0}
+em{display:block}
+section{grid-template-columns:100%;gap:22px;padding:30px 0}
+h2:before{display:inline;margin-right:13px}
+th{font-size:13px}dt{font-size:18px}dd{font-size:14px}
+footer div{flex-wrap:wrap}
+}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+<header>
+<a class="brand" href="#top" aria-label="Zairylle Maghanoy">ZM</a>
+<nav aria-label="Portfolio"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a></nav>
+<a href="https://github.com/maghanoyzairylle-lab">GitHub ↗</a>
+</header>
+<main>
+<div class="folio"><span>Developer portfolio</span><span>Cebu, Philippines</span></div>
+<h1>Zairylle <em>Maghanoy</em></h1>
+<section id="about">
+<h2 data-n="I.">About</h2>
+<div><p class="intro">I’m a first-year BS Computer Science student at Cebu Institute of Technology–University, interested in remote work in cloud infrastructure and defensive cybersecurity.</p>
+<p>I learn best when I build something small, change one thing, and test it again. My favorite part is figuring out how to explain why the result changed.</p></div>
+</section>
+<section id="projects">
+<h2 id="project-heading" data-n="II.">Projects</h2>
+<table aria-labelledby="project-heading">
+<thead><tr><th scope="col">Project</th><th scope="col">What I built</th><th scope="col">Tools</th><th scope="col">Source / Demo</th></tr></thead>
+<tbody></tbody>
+<tfoot><tr><td colspan="4">No projects published yet.</td></tr></tfoot>
+</table>
+</section>
+<section id="skills">
+<h2 data-n="III.">Skills</h2>
+<dl>
+<div><dt>C fundamentals</dt><dd>Coursework</dd></div>
+<div><dt>JavaScript / Node.js</dt><dd>Learning</dd></div>
+<div><dt>Git</dt><dd>Learning</dd></div>
+</dl>
+</section>
+<section id="certifications">
+<h2 data-n="IV.">Certifications</h2>
+<div><h3>Google Cloud Cybersecurity Certificate</h3><p class="meta">Google Skills · In Progress</p></div>
+</section>
+</main>
+</div>
+<footer><div class="wrap"><span>Zairylle Maghanoy</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
